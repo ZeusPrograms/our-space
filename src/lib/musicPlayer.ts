@@ -43,7 +43,7 @@ export const tracks: Track[] = [
   {
     id: 5,
     title: "Dil Tu Jaan Tu",
-    artist: "Unknown Artist",
+    artist: "Gurnazar, Chet Singh",
     src: "/music/dil-tu-jaan-tu.mp3",
     gradient: "from-red-200 via-orange-200 to-yellow-200",
     bg: "bg-red-50",
@@ -51,7 +51,7 @@ export const tracks: Track[] = [
   {
     id: 6,
     title: "Hossana",
-    artist: "Unknown Artist",
+    artist: "A.R. Rahman",
     src: "/music/hossana.mp3",
     gradient: "from-green-200 via-lime-200 to-teal-200",
     bg: "bg-green-50",
