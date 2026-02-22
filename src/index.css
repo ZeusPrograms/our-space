@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #FAFAFA;
+  color: #1F1F1F;
+  font-family: Inter, system-ui, sans-serif;
+}
+.container-soft {
+  @apply max-w-5xl mx-auto px-6;
+}

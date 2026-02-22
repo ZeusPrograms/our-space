@@ -1,0 +1,52 @@
+.lux-calendar {
+  border: none;
+  border-radius: 24px;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 40px -20px rgba(0,0,0,0.15);
+}
+
+.react-calendar__tile {
+  border-radius: 12px;
+  padding: 14px 0;
+}
+
+.react-calendar__tile--active {
+  background: black;
+  color: white;
+}
+
+.react-calendar__tile--now {
+  background: rgba(0,0,0,0.05);
+}
+
+.react-calendar__navigation button {
+  font-weight: 500;
+}
+
+.memory-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin: 6px auto 0;
+}
+
+.dot-default {
+  background: #111;
+}
+
+.dot-rose {
+  background: #d17c8f;
+}
+
+.dot-amber {
+  background: #d6a24c;
+}
+
+.dot-indigo {
+  background: #5b6b8a;
+}
+.modal-open {
+  filter: blur(6px);
+}
